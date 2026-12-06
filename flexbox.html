@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <link rel="stylesheet" href="flexbox.css">
+</head>
+<body>
+    <h1>Flexbox</h1>
+    <p>It is used to create flexible layouts in CSS. <br>
+    In flex box it is used to change the layout or arrangement from row direction to column direction or column direction to row direction </p>
+    <h4>Flex direction </h4> It is used to change the direction of the flex items in a flex container. <br>
+    <p>There are four values of flex direction property:</p>
+    <ul>
+        <li>row</li>
+        <li>row-reverse</li>
+        <li>column</li>
+        <li>column-reverse</li>
+    </ul>
+
+    Row is used to arrange the items in row format that is left to right in the container 
+    <br>
+    Row-Reverse is used to arrange the items in row direction that is right to left in the container
+    <br>
+    Column is used to arrange the items in column format that is top to bottom in the container
+    <br>
+    Column-Reverse is used to arrange the items in column direction that is bottom to top in the container
+    <br>
+    <hr>
+    <h4>Justify Content</h4>
+    Justify content is used to align the items in a flex container along the main axis. <br>
+    There are five values of justify content property:
+    <ul>
+        <li>flex-start</li>
+        <li>flex-end</li>
+        <li>center</li>
+        <li>space-between</li>
+        <li>space-around</li>
+    </ul>
+    Flex-start is used to align the items at the start of the container. <br>   
+    flex-end is used to align the items at the end of the container. <br>
+    Center is used to align the items at the center of the container. <br>
+    Space-between is used to align the items with equal space between them. <br>
+    Space-around is used to align the items with equal space around them. <br>
+    <hr>
+    <h4>Align Items</h4>
+    Align items is used to align the items in a flex container along the cross axis. <br>
+    There are five values of align items property:
+    <ul>
+        <li>flex-start</li>
+        <li>flex-end</li>
+        <li>center</li>
+        <li>baseline</li>
+        <li>stretch</li>
+    </ul>
+    Flex-start is used to align the items at the start of the container. <br>
+    Flex-end is used to align the items at the end of the container. <br>
+    Center is used to align the items at the center of the container. <br>
+    Baseline is used to align the items at the baseline of the container. <br>
+    Stretch is used to stretch the items to fill the container. <br>
+    <hr>
+    <h4></h4>
+    <h4>Flex wrap </h4>
+    <br> 
+
+    flex wrap is used to wrap all items in a container in a single line or multiple lines based on the available space. <br>
+    There are three values of flex wrap property:
+    <ul>
+        <li>nowrap</li>
+        <li>wrap</li>
+        <li>wrap-reverse</li>
+    </ul>
+   No Wrap - It is used to prevent the flex items from wrapping. 
+   <br>
+    Wrap - It is used to allow the flex items to wrap onto multiple lines, from top to bottom.
+    <br>
+    Wrap-Reverse - It is used to allow the flex items to wrap onto multiple lines, from bottom to top.
+    <br>
+
+    <h4>Flex-flow</h4>
+
+    Flex-flow is a shorthand property for flex-direction and flex-wrap.
+    <br>Example of flex-flow: row-wrap <br>
+  <hr>
+    <h4>Flex-Basis</h4>
+    Flex-basis is used to set the initial size of a flex item before any available space is distributed according to the flex factors. <br>
+    It can be set to a specific length (e.g., px, em, rem), It will be used in if we  use flex shrink or flex grow property. <br>
+
+   <h4> Flex grow</h4>
+    Flex grow is used to specify how much a flex item should grow relative to the rest of the flex items in the container. <br>
+     It can be set to a number (e.g., 1, 2, 3), It will be used in if we  use flex shrink or flex basis property. <br>
+    
+     <h4>Flex shrink</h4>
+     Flex shrink is used to specify how much a flex item should shrink relative to the rest of the flex items in the container. <br>
+     It can be set to a number (e.g., 1, 2, 3), It will be used in if we  use flex grow or flex basis property. <br>    
+
+     example of flex-grow, flex-shrink and flex-basis: <br>
+    
+     flex: 2 1 200px; <br>
+    It is a shorthand property for flex-grow, flex-shrink, and flex-basis. <br>
+    first value is flex-grow, second value is flex-shrink and third value is flex-basis. In this code flex grow is 2, flex shrink is 1 and flex basis is 200px. <br>
+    <hr>
+
+    <h4>Order </h4>
+    It is used to specify the order of the flex items in a flex container. <br>
+    It can be set to a number (-1,0,1), It will be used in if we  use flex shrink or flex basis property. <br>
+    
+    That is if multiple container is present if we give the order number it will specify the order of the flex items. If we give -1 it will move the item to the beginning of the container. if we give 1 it will move the item to the end of the container. <br>
+    <hr>
+
+
+<div class="container">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+<div class="box">5</div>
+<div class="box">6</div>
+</div>
+</body>
+</html>
